@@ -7,7 +7,7 @@ description: >
 
 execution_mode: trusted
 entry_point: src/main.py
-framework_version: "2.1.2"
+framework_version: ">=2.1.2"
 
 requires:
   - name: auth
